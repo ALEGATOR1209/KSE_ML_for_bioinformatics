@@ -39,6 +39,7 @@ dependencies = [
     "medmnist>=3.0.2",
     "rdkit>=2026.9.2",
     "chembl-webresource-client>=0.10.9",
+    "cellsam",
 ]
 
 [project.optional-dependencies]
@@ -86,6 +87,7 @@ torchvision = [
     { index = "pytorch-cpu", extra = "cpu" },
     { index = "pytorch-cu128", extra = "cu128" },
 ]
+cellsam = { git = "https://github.com/vanvalenlab/cellSAM.git" }
 
 [[tool.uv.index]]
 name = "pytorch-cpu"
